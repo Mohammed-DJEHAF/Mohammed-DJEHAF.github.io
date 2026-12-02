@@ -3,7 +3,7 @@ title: "A hierarchical ASM1 calibration framework under limited data conditions:
 collection: publications
 category: manuscripts
 permalink: /publication/2026-10-01-a-hierarchical-asm1-calibration-framework-under-li
-date: 2026-10-01 23:57:00
+date: 2026-10-01 23:55:00
 venue: "Water Practice and Technology, wpt2026506"
 excerpt: "O. Kada Kloucha, B. Benyahia, <b>M. A. Djehaf</b>, O. Ounadjela, B. Cherki"
 paperurl: "https://doi.org/10.2166/wpt.2026.506"

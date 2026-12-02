@@ -35,4 +35,4 @@ Selected work: [A hierarchical ASM1 calibration framework under limited data con
 ## Output
 <img src="/images/publications_per_year.svg" alt="Bar chart of journal articles and conference papers per year" style="width:100%; max-width:760px; display:block; margin:1em auto;">
 
-30 journal articles and datasets and 41 conference papers, listed on the [Publications](/publications/) and [Talks](/talks/) pages.
+31 journal articles and datasets and 41 conference papers, listed on the [Publications](/publications/) and [Talks](/talks/) pages.
