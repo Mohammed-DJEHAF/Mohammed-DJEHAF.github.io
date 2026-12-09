@@ -3,7 +3,7 @@ title: "A robust integrated planning-control framework for differential-drive mo
 collection: publications
 category: manuscripts
 permalink: /publication/2026-12-01-a-robust-integrated-planning-control-framework-for
-date: 2026-12-01 23:59:00
+date: 2026-12-01 23:58:00
 venue: "Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering"
 excerpt: "A. N. Benali, A. Benaissa, <b>M. A. Djehaf</b>"
 paperurl: "https://doi.org/10.1177/09596518261508175"

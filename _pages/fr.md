@@ -30,8 +30,8 @@ Je suis **ouvert à toute collaboration scientifique**, en particulier autour de
 
 Publications récentes
 ======
+* K. Djehaf, M. A. Djehaf (2026). Managing Algeria's water–energy–food nexus: Groundwater quality, policy trade-offs and priorities for arid systems. *Physics and Chemistry of the Earth, Parts A/B/C*, 105050. [DOI](https://doi.org/10.1016/j.pce.2026.105050)
 * M. A. Djehaf, M.-H. Benzaama, A. Boudenne, K. Benzarti (2026). A deep residual graph convolutional neural network for hybrid physics data-driven modelling of latent heat transfer in cement mortar walls filled with bio-based phase change materials. *Applied Thermal Engineering*. [DOI](https://doi.org/10.1016/j.applthermaleng.2026.132512)
 * K. Djehaf, M. A. Djehaf (2026). Temperature seasonality and spatially structured variation in cutaneous leishmaniasis in Algeria: a source-verified national panel, 2000–2024. *Acta Tropica*, 108366. [DOI](https://doi.org/10.1016/j.actatropica.2026.108366)
-* M. A. Djehaf, A. Hamet Sidi, Y. I. Djilani Kobibi (2026). Visual Servoing Sliding Mode Control with Vibration Model Compensation for Trajectory Tracking in a 2-DOF Ball Balancer System. *Vibration*, 9(1), 19. [DOI](https://doi.org/10.3390/vibration9010019)
 
 La liste complète est sur les pages [Publications](/publications/) et [Talks](/talks/) (en anglais), et sur [Google Scholar](https://scholar.google.com/citations?user=TKBBz6IAAAAJ). Mon CV est disponible en [français (PDF)](/files/CV_Djehaf_FR.pdf) et en [anglais (PDF)](/files/CV_Djehaf_EN.pdf).
