@@ -20,8 +20,8 @@ main:
   - title: "News"
     url: /year-archive/
 
-  - title: "Blog Posts"
-    url: /blog/
+  - title: "Share"
+    url: /share/
 
   - title: "CV"
     url: /cv/

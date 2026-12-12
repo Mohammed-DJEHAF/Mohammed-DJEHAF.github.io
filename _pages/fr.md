@@ -12,10 +12,11 @@ J'ai obtenu mon doctorat en électrotechnique à l'Université Djillali Liabès 
 
 Thèmes de recherche
 ======
+* Commande grid-forming des ressources raccordées par onduleurs (IBR) : machine synchrone virtuelle et commande par statisme pour les liaisons HVDC à MMC, les parcs éoliens et le stockage par batteries, et stabilité sur réseaux faibles et forts
 * Transport d'énergie en courant continu haute tension (HVDC), convertisseurs modulaires multiniveaux et réseaux à courant continu multiterminaux
 * Dispositifs FACTS et intégration de la production éolienne et photovoltaïque
 * Réseaux de neurones informés par la physique (PINN) et réseaux de neurones sur graphes pour les systèmes énergétiques et la physique du bâtiment
-* Estimation de l'état de charge des systèmes de stockage par batteries
+* Estimation des états des systèmes de stockage par batteries (« state of X ») : état de charge, état de puissance, état de santé et perte de capacité, température interne, de la cellule au rack
 * Commande robuste, non linéaire et intelligente (modes glissants, logique floue, apprentissage par renforcement)
 * Micro-réseaux, gestion de l'énergie et simulation temps réel (RT-LAB / OPAL-RT)
 

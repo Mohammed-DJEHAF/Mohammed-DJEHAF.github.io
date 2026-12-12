@@ -1,7 +1,7 @@
 ---
 title: "Title of the post"
 date: 2026-01-31
-excerpt: "One sentence shown in the Blog Posts list."
+excerpt: "One sentence shown in the Share list."
 ---
 
 One or two sentences introducing what you share.
@@ -17,7 +17,7 @@ One or two sentences introducing what you share.
 <!--
 HOW TO USE
 Create a new file in the _blog folder on GitHub (Add file > Create new file), named  YYYY-MM-DD-short-title.md,
-paste this template and change the title, date and excerpt. It appears in "Blog Posts" a few minutes later.
+paste this template and change the title, date and excerpt. It appears in "Share" a few minutes later.
 
 - YouTube: the VIDEO_ID is the code after "v=" in the link,
   e.g. https://www.youtube.com/watch?v=dQw4w9WgXcQ  ->  id="dQw4w9WgXcQ"  (or after youtu.be/).

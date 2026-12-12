@@ -8,6 +8,10 @@ My research aims at **reliable, sustainable energy systems**: from high-voltage 
 
 <img src="/images/research-overview.svg" alt="Overview of my research areas around sustainable energy systems" style="width:100%; max-width:760px; display:block; margin:1.2em auto;">
 
+## Grid-forming control of inverter-based resources
+Grid-forming control (virtual synchronous machine, droop, internal-energy regulation) of inverter-based resources: MMC-HVDC converter stations, wind farms and battery energy storage, and their stability and fault behaviour across weak and strong AC grids.
+Selected work: [Internal-energy regulation in grid-forming MMC-HVDC: a factorial study across weak-to-strong AC grids](https://doi.org/10.1016/j.nxener.2026.101183) (*Next Energy*, 2026).
+
 ## HVDC transmission, modular multilevel converters and FACTS
 Modelling, control and dynamic performance of VSC- and MMC-based HVDC links, multi-terminal DC grids (DC voltage droop and margin control) and UPFC-based power-flow control, including electromagnetic-transient (EMT) models.
 Selected work: [Internal-energy regulation in grid-forming MMC-HVDC: a factorial study across weak-to-strong AC grids](https://doi.org/10.1016/j.nxener.2026.101183) (*Next Energy*, 2026); [MMC-based HVDC transmission systems models in EMT-type program](https://doi.org/10.18280/jesa.550606) (2022); [Implementation of DC voltage controllers on enhancing the stability of multi-terminal DC grids](https://doi.org/10.11591/ijece.v11i3.pp1894-1904) (2021).
@@ -17,7 +21,7 @@ Physics-informed neural networks (PINNs) and graph neural networks for coupled h
 Selected work: [A deep residual graph convolutional neural network for hybrid physics data-driven modelling of latent heat transfer](https://doi.org/10.1016/j.applthermaleng.2026.132512) (2026); [Regularized radial basis function for mixed-mode fracture parameters prediction](https://doi.org/10.1177/09544062261478692) (2026).
 
 ## Batteries, storage and smart grids
-State-of-charge estimation for battery racks and energy management of microgrids, in joint work on the smart-grid platform of IRC-ESTP (91.3 kWh lithium-ion rack).
+Battery state estimation (state of X: state of charge, state of power, state of health and capacity fade, internal temperature) for cells and battery racks, and energy management of microgrids, in joint work on the smart-grid platform of IRC-ESTP (91.3 kWh lithium-ion rack).
 Selected work: [Optimizing grid-connected microgrid energy management through advanced heuristic algorithms](https://doi.org/10.1109/ICAEE61760.2024.10783352) (2024).
 
 ## Robust and intelligent control

@@ -15,10 +15,11 @@ I received my PhD in Electrical Engineering from Djillali Liabès University of 
 
 Research interests
 ======
+* Grid-forming control of inverter-based resources (IBRs): virtual synchronous machines and droop control for MMC-HVDC links, wind farms and battery storage, with stability across weak and strong AC grids
 * High-voltage direct-current (HVDC) transmission, modular multilevel converters and multi-terminal DC grids
 * FACTS devices and the integration of wind and photovoltaic generation
 * Physics-informed neural networks (PINNs) and graph neural networks for energy systems and building physics
-* State-of-charge estimation of battery storage systems
+* State estimation of battery storage systems (state of X): state of charge, state of power, state of health and capacity fade, and internal temperature, from cells to battery racks
 * Robust, nonlinear and intelligent control (sliding mode, fuzzy logic, reinforcement learning)
 * Microgrids, energy management and real-time simulation (RT-LAB / OPAL-RT)
 
@@ -32,8 +33,11 @@ Collaborations
 Selected recent publications
 ======
 * M. A. Djehaf, M.-H. Benzaama, A. Boudenne, K. Benzarti (2026). A deep residual graph convolutional neural network for hybrid physics data-driven modelling of latent heat transfer in cement mortar walls filled with bio-based phase change materials. *Applied Thermal Engineering*. [DOI](https://doi.org/10.1016/j.applthermaleng.2026.132512)
-* M. A. Djehaf, A. Hamet Sidi, Y. I. Djilani Kobibi (2026). Visual Servoing Sliding Mode Control with Vibration Model Compensation for Trajectory Tracking in a 2-DOF Ball Balancer System. *Vibration*, 9(1), 19. [DOI](https://doi.org/10.3390/vibration9010019)
-* A. Achar et al. (2024). Robust Lyapunov-Based Power Controllers with Integral Action for a Wind Farm. *Electric Power Components and Systems*. [DOI](https://doi.org/10.1080/15325008.2024.2311880)
+* A. Feddaoui, M. A. Djehaf (2026). A novel rule based control method for hierarchical wind farm power management. *Energy Reports*. [DOI](https://doi.org/10.1016/j.egyr.2026.109599)
+* A. Feddaoui, M. A. Djehaf (2026). Internal-energy regulation in grid-forming MMC-HVDC: A factorial study across weak-to-strong AC grids. *Next Energy*, 14, 101183. [DOI](https://doi.org/10.1016/j.nxener.2026.101183)
+* K. Djehaf, M. A. Djehaf (2026). Managing Algeria's water–energy–food nexus: Groundwater quality, policy trade-offs and priorities for arid systems. *Physics and Chemistry of the Earth, Parts A/B/C*, 105050. [DOI](https://doi.org/10.1016/j.pce.2026.105050)
+* M. A. Bouchelarm, M. A. Djehaf, A. Boulenouar, M. Chafi, N. Benseddiq (2026). Improving the performance of cracked aluminium structures using composite patch repairs: a numerical and statistical investigation. *The International Journal of Advanced Manufacturing Technology*. [DOI](https://doi.org/10.1007/s00170-025-17194-z)
+* K. Djehaf, M. A. Djehaf (2026). Temperature seasonality and spatially structured variation in cutaneous leishmaniasis in Algeria: A source-verified national panel, 2000–2024. *Acta Tropica*, 108366. [DOI](https://doi.org/10.1016/j.actatropica.2026.108366)
 
 Open to collaboration
 ======

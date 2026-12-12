@@ -236,7 +236,7 @@ collections:
     permalink: /:collection/:path/
   blog:
     output: true
-    permalink: /:collection/:path/
+    permalink: /share/:path/
 
 
 # These settings control how pages and collections are included in the site

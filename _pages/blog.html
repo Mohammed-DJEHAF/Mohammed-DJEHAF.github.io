@@ -1,13 +1,15 @@
 ---
 layout: archive
-title: "Blog Posts"
-permalink: /blog/
+title: "Share"
+permalink: /share/
+redirect_from:
+  - /blog/
 author_profile: true
 ---
 
 {% include base_path %}
 
-<p>Videos, posts and threads shared from YouTube, LinkedIn, X and other platforms.</p>
+<p>Scientific posts, videos and threads from LinkedIn, YouTube, X and other platforms that I find useful for my research fields: grid-forming control, HVDC, battery storage, physics-informed machine learning and robust control.</p>
 
 {% assign blogposts = site.blog | sort: "date" | reverse %}
 {% if blogposts.size == 0 %}
